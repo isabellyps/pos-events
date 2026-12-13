@@ -1,0 +1,8 @@
+package br.com.posunipds.events.exception;
+
+public class NotFoundException extends RuntimeException {
+
+    public NotFoundException(String message) {
+        super(message);
+    }
+}
